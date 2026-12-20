@@ -1,0 +1,91 @@
+/* ===== Base (mobile-first) ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: Georgia, "Times New Roman", serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+#app { max-width: 560px; margin: 0 auto; overflow-x: hidden; }
+img { max-width: 100%; display: block; }
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+.section { padding: 56px 24px; text-align: center; }
+.section-title { font-size: 1.7rem; letter-spacing: .06em; margin-bottom: 6px; color: var(--accent); }
+.section-sub { color: var(--muted); font-size: .95rem; margin-bottom: 28px; font-style: italic; }
+.btn-primary, .btn-outline, .btn-music {
+  display: inline-block; padding: 12px 28px; border-radius: 999px; font-size: 1rem;
+  cursor: pointer; text-decoration: none; font-family: inherit; margin-top: 16px;
+}
+.btn-primary { background: var(--accent); color: #fff; border: 1px solid var(--accent); }
+.btn-outline { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+.btn-music { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+.btn-music.on { background: var(--accent); color: #fff; }
+
+/* Cover */
+.cover { min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 40px 24px; gap: 10px; }
+.cover-eyebrow { letter-spacing: .35em; text-transform: uppercase; font-size: .8rem; color: var(--muted); }
+.cover-names { font-size: 3rem; line-height: 1.1; color: var(--accent); }
+.cover-names span { font-size: 1.6rem; }
+.cover-date { font-size: 1.05rem; letter-spacing: .08em; }
+.cover-img { width: 78%; max-width: 320px; border-radius: 160px 160px 12px 12px; margin: 14px auto; object-fit: cover; aspect-ratio: 3/4; border: 1px solid var(--line); }
+.cover-to { color: var(--muted); font-size: .95rem; }
+
+/* Countdown */
+.cd-box { display: flex; justify-content: center; gap: 12px; }
+.cd-item { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 10px; min-width: 68px; }
+.cd-item span { display: block; font-size: 1.8rem; color: var(--accent); font-weight: bold; }
+.cd-item small { color: var(--muted); font-size: .8rem; }
+
+/* Mempelai */
+.person { margin: 22px 0; }
+.avatar { width: 74px; height: 74px; border-radius: 50%; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 2rem; margin: 0 auto 10px; }
+.person h3 { font-size: 1.3rem; color: var(--accent); }
+.amp { font-size: 2rem; color: var(--accent); font-style: italic; }
+
+/* Jadwal */
+.event-card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 24px 18px; margin: 0 auto 18px; max-width: 420px; }
+.event-card h3 { color: var(--accent); font-size: 1.25rem; }
+.event-time { font-weight: bold; margin: 4px 0; }
+.event-addr { color: var(--muted); font-size: .92rem; margin-bottom: 6px; }
+
+/* Galeri */
+.gallery-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.gallery-img { width: 100%; aspect-ratio: 3/4; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); }
+
+/* RSVP */
+.wish-list { max-width: 440px; margin: 0 auto 20px; text-align: left; }
+.wish-item { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin-bottom: 10px; }
+.wish-attend { float: right; font-size: .8rem; color: var(--accent); }
+.wish-empty { text-align: center; color: var(--muted); }
+.rsvp-form { max-width: 440px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
+.rsvp-form input, .rsvp-form select, .rsvp-form textarea {
+  width: 100%; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px;
+  font-family: inherit; font-size: 1rem; background: #fff; color: #222;
+}
+.form-note { font-size: .82rem; color: var(--muted); }
+
+/* Amplop */
+.gift-card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px 18px; margin: 0 auto 16px; max-width: 420px; }
+.gift-bank { font-weight: bold; color: var(--accent); }
+.gift-num { font-size: 1.25rem; letter-spacing: .06em; margin: 4px 0; }
+
+/* Penutup */
+.closing-text { max-width: 440px; margin: 0 auto 12px; font-style: italic; }
+.closing-names { font-size: 1.8rem; color: var(--accent); margin: 8px 0; }
+.music-note, .footer-note { font-size: .82rem; color: var(--muted); margin-top: 14px; }
+
+/* ===== Tema Minimalis ===== */
+.theme-minimalis { --bg: #ffffff; --text: #1a1a1a; --accent: #111111; --muted: #777; --card: #fafafa; --line: #e5e5e5; }
+.theme-minimalis .cover-names { font-family: "Helvetica Neue", Arial, sans-serif; font-weight: 300; letter-spacing: .04em; text-transform: uppercase; font-size: 2.4rem; }
+.theme-minimalis .section-title { font-family: "Helvetica Neue", Arial, sans-serif; font-weight: 300; text-transform: uppercase; letter-spacing: .18em; font-size: 1.25rem; }
+.theme-minimalis .cover-img { border-radius: 0; }
+
+/* ===== Tema Floral ===== */
+.theme-floral { --bg: #fdf6f2; --text: #5b4444; --accent: #c07a8a; --muted: #a08a8a; --card: #fffafa; --line: #f0d9d9; }
+.theme-floral .cover { background: url("assets/floral-ornament.webp") top center/220px no-repeat, #fdf6f2; }
+.theme-floral .cover-img { border: 3px solid #f0d9d9; }
+.theme-floral .section-title { font-style: italic; }
+
+/* ===== Tema Adat Jawa ===== */
+.theme-jawa { --bg: #f7efe2; --text: #4a3220; --accent: #8a6d1f; --muted: #8a7355; --card: #fffaf0; --line: #d9c48a; }
+.theme-jawa .cover { background: repeating-linear-gradient(45deg, rgba(138,109,31,.05) 0 12px, transparent 12px 24px), #f7efe2; }
+.theme-jawa .section-title { letter-spacing: .12em; }
+.theme-jawa .cover-img { border: 3px solid #d9c48a; }
+.theme-jawa .btn-primary { background: #8a6d1f; border-color: #8a6d1f; }

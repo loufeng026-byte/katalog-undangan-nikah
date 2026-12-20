@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Undangan Pernikahan Raka &amp; Sinta — Minimalis</title>
+<link rel="stylesheet" href="themes.css">
+</head>
+<body>
+<div id="app"></div>
+<script src="engine.js"></script>
+<script>
+window.INVITATION_DATA = {
+  templateName: "Template Minimalis",
+  groom: { short: "Raka", name: "Raka Pradana, S.T.", parents: "Bpk. Hendra Pradana & Ibu Ratna Pradana" },
+  bride: { short: "Sinta", name: "Sinta Maharani, S.E.", parents: "Bpk. Budi Santoso & Ibu Dewi Santoso" },
+  date: "2027-03-14",
+  photo: "assets/couple-minimalis.webp",
+  events: [
+    { title: "Akad Nikah", time: "08.00 – 10.00 WIB", venue: "Gedung Serbaguna Al-Azhar", address: "Jl. Sisingamangaraja No. 12, Jakarta Selatan", maps: "https://maps.google.com/?q=Jakarta+Selatan" },
+    { title: "Resepsi", time: "11.00 – 14.00 WIB", venue: "Gedung Serbaguna Al-Azhar", address: "Jl. Sisingamangaraja No. 12, Jakarta Selatan", maps: "https://maps.google.com/?q=Jakarta+Selatan" }
+  ],
+  gallery: ["assets/couple-minimalis.webp", "assets/floral-ornament.webp", "assets/couple-minimalis.webp", "assets/floral-ornament.webp"],
+  accounts: [
+    { bank: "BCA", number: "1234567890", holder: "Raka Pradana" },
+    { bank: "Mandiri", number: "0987654321", holder: "Sinta Maharani" }
+  ]
+};
+renderInvitation(window.INVITATION_DATA, "minimalis");
+</script>
+</body>
+</html>

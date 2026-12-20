@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Undangan Pernikahan Raka &amp; Sinta — Floral</title>
+<link rel="stylesheet" href="themes.css">
+</head>
+<body>
+<div id="app"></div>
+<script src="engine.js"></script>
+<script>
+window.INVITATION_DATA = {
+  templateName: "Template Floral",
+  groom: { short: "Raka", name: "Raka Pradana, S.T.", parents: "Bpk. Hendra Pradana & Ibu Ratna Pradana" },
+  bride: { short: "Sinta", name: "Sinta Maharani, S.E.", parents: "Bpk. Budi Santoso & Ibu Dewi Santoso" },
+  date: "2027-06-20",
+  photo: "assets/couple-floral.webp",
+  events: [
+    { title: "Akad Nikah", time: "09.00 – 11.00 WIB", venue: "The Ritz Garden Hall", address: "Jl. Sudirman Kav. 52, Jakarta", maps: "https://maps.google.com/?q=Jakarta" },
+    { title: "Resepsi", time: "12.00 – 15.00 WIB", venue: "The Ritz Garden Hall", address: "Jl. Sudirman Kav. 52, Jakarta", maps: "https://maps.google.com/?q=Jakarta" }
+  ],
+  gallery: ["assets/couple-floral.webp", "assets/floral-ornament.webp", "assets/couple-floral.webp", "assets/floral-ornament.webp"],
+  accounts: [
+    { bank: "BCA", number: "1234567890", holder: "Raka Pradana" },
+    { bank: "DANA", number: "081234567890", holder: "Sinta Maharani" }
+  ]
+};
+renderInvitation(window.INVITATION_DATA, "floral");
+</script>
+</body>
+</html>

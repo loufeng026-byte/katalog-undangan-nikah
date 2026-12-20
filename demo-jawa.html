@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Undangan Pernikahan Raka &amp; Sinta — Adat Jawa</title>
+<link rel="stylesheet" href="themes.css">
+</head>
+<body>
+<div id="app"></div>
+<script src="engine.js"></script>
+<script>
+window.INVITATION_DATA = {
+  templateName: "Template Adat Jawa",
+  groom: { short: "Raka", name: "Raka Pradana, S.T.", parents: "Bpk. Hendra Pradana & Ibu Ratna Pradana" },
+  bride: { short: "Sinta", name: "Sinta Maharani, S.E.", parents: "Bpk. Budi Santoso & Ibu Dewi Santoso" },
+  date: "2027-09-12",
+  photo: "assets/couple-jawa.webp",
+  events: [
+    { title: "Akad Nikah", time: "08.00 – 10.00 WIB", venue: "Pendopo Agung Yogyakarta", address: "Jl. Malioboro No. 1, Yogyakarta", maps: "https://maps.google.com/?q=Malioboro+Yogyakarta" },
+    { title: "Resepsi", time: "11.00 – 14.00 WIB", venue: "Pendopo Agung Yogyakarta", address: "Jl. Malioboro No. 1, Yogyakarta", maps: "https://maps.google.com/?q=Malioboro+Yogyakarta" }
+  ],
+  gallery: ["assets/couple-jawa.webp", "assets/floral-ornament.webp", "assets/couple-jawa.webp", "assets/floral-ornament.webp"],
+  accounts: [
+    { bank: "BRI", number: "1122334455", holder: "Raka Pradana" },
+    { bank: "BCA", number: "1234567890", holder: "Sinta Maharani" }
+  ]
+};
+renderInvitation(window.INVITATION_DATA, "jawa");
+</script>
+</body>
+</html>
